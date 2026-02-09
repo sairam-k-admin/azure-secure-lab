@@ -1,0 +1,5 @@
+today I learn azure devops basics 
+previous i learn how to create vm & resource group, vnet & nsg
+and i create vm and added vnet, nsg rules and monitoring also 
+now working that vm.
+now i learn how to install git. 
